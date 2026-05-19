@@ -3,7 +3,7 @@ import struct
 import matplotlib.pyplot as plt
 
 def main():
-    num_points = 300
+    num_points = 500
     n_clusters = 5  # まとまり(クラスタ)の数。お好みで変更可能です。
     filename = "points.bin"
     
@@ -25,8 +25,8 @@ def main():
             
             while True:
                 # 正規分布（ガウス分布）で中心点の周辺に点を生成 (標準偏差を35として広げています)
-                x = random.gauss(cx, 15)
-                y = random.gauss(cy, 15)
+                x = random.gauss(cx, 27)
+                y = random.gauss(cy, 27)
                 
                 # 0 < x < 300, 0 < y < 300 の範囲に収まっているか確認
                 if 0 < x < 300 and 0 < y < 300:
